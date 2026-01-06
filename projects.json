@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Brain Tumor Detection",
+    "description": "MRI image-based brain tumor detection using machine learning techniques and data visualization.",
+    "image": "assets/braintumor.png",
+    "live": "https://monisha8-ux-brain-tumour-app-lp8cet.streamlit.app/",
+    "github": "https://github.com/Monisha8-ux/Brain_Tumour"
+  }
+  
+]
